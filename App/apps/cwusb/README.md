@@ -189,7 +189,7 @@ keyer, CW receive, display, settings and RF keying are shared with CW Keyer.
   Johan Denoyer F4WAT ([@jdenoy](https://github.com/jdenoy)).
 - One-time arming gesture and `IAMB A` / `IAMB B` keyer modes: Sébastien
   F4LPF ([@lemiller-dev](https://github.com/lemiller-dev)), implemented and
-  tested with OpenAI Codex and ChatGPT.
+  tested.
 - Original CW Keyer base: Armel F4HWN
   ([@armel](https://github.com/armel)).
 - USB-C wiring based on KI6CR's CW adapter for the UV-K5 V3.
